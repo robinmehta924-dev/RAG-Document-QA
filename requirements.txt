@@ -4,3 +4,5 @@ pypdf
 sentence-transformers
 faiss-cpu
 numpy
+transformers
+torch
